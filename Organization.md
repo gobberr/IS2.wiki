@@ -1,4 +1,3 @@
-***
 ### Members
 * Rupert Gobber (181836)
 * Niccolò Carlo Bellucco ()
