@@ -1,11 +1,11 @@
 ### Members
-* Rupert Gobber (181836)
-* Niccolò Carlo Bellucco (179412)
-* Stefano Rizzolo ()
-* Aleksandar Gjoreski (181846)
-* Luca Fregolon (179520)
-* Saverio Turetta (180146)
-* Sebastiano Cassol (180374)
+* Rupert Gobber (181836) - Back-end
+* Niccolò Carlo Bellucco (179412) - Back-end
+* Stefano Rizzolo () - Front-end
+* Aleksandar Gjoreski (181846) - Front-end
+* Luca Fregolon (179520) - Back-end
+* Saverio Turetta (180146) - Front-end
+* Sebastiano Cassol (180374) - Back-end
 
 ***
 ### Communication
