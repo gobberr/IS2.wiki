@@ -1,11 +1,11 @@
 ### Members
-* Rupert Gobber (181836) - Back-end
-* Niccolò Carlo Bellucco (179412) - Back-end
+* [Rupert Gobber](https://github.com/gobberr) (181836) - Back-end
+* [Niccolò Carlo Bellucco](https://github.com/nicobell) (179412) - Back-end
+* [Aleksandar Gjoreski](https://github.com/alezen9) (181846) - Front-end
+* [Luca Fregolon](https://github.com/luke08) (179520) - Back-end
+* [Saverio Turetta](https://github.com/save196) (180146) - Front-end
+* [Sebastiano Cassol](https://github.com/cassolseba) (180374) - Back-end
 * Stefano Rizzolo () - Front-end
-* Aleksandar Gjoreski (181846) - Front-end
-* Luca Fregolon (179520) - Back-end
-* Saverio Turetta (180146) - Front-end
-* Sebastiano Cassol (180374) - Back-end
 
 ***
 ### Communication
