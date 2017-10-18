@@ -1,3 +1,4 @@
+* Home
 * Vision
+* Components
 * Organization
-* API & Software
