@@ -1,4 +1,4 @@
-### Members
+### Members ***
 * [Rupert Gobber](https://github.com/gobberr) (181836) - Back-end
 * [Niccolò Carlo Bellucco](https://github.com/nicobell) (179412) - Back-end
 * [Aleksandar Gjoreski](https://github.com/alezen9) (181846) - Front-end
