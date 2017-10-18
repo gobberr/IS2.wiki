@@ -24,3 +24,7 @@
 ### Release 2
 * Mobile app
 * Possibility to find study groups
+
+***
+### Branching System
+We analyzed the various branching systems and we choose the gitflow workflow methods because we think that it suits best for us.
