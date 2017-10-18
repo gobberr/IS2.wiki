@@ -8,4 +8,4 @@ TRY IT!
   
   
   
-Take a look at the notes page
+Take a look at the notes page.
