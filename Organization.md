@@ -14,6 +14,11 @@
 
 ***
 ### Release 1
+* Log in with Unitn e-mail
+* Search for tutoring
+* Offer tutoring
+* Book tutoring
+* Possibility to see where is the tutoring directly on the map (Google Maps) 
 
 ***
 ### Release 2
