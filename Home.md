@@ -1,4 +1,4 @@
-[Logo](https://github.com/gobberr/IS2/blob/master/logo.png)
+![Logo](https://github.com/gobberr/IS2/blob/master/logo.png)
 ***
 
 **We can't help everyone, but every one can help someone... Maybe that someone is you!**  
