@@ -1,6 +1,6 @@
-**We can't help everyone, but every one can help someone... Maybe that someone are you!**
 
 ***
 
+**We can't help everyone, but every one can help someone... Maybe that someone are you!**
 If you need help to prepare an exam or you want to help someone to do it, you've come at the right place!
-With our webapp you can find other students that need reps directly at the university or all around the city of Trento and more.
+With our webapp you can find other students (or ex-students) that need or offers reps in all over the city of Trento and other cities.
