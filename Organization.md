@@ -22,7 +22,7 @@
 * User profile
 
 ***
-### Release 2
+### Release 2 (possible features)
 * Mobile app
 * Possibility to find study groups
 * Every user have a calendar where will be displayed the reps schedule
