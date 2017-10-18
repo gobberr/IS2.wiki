@@ -18,12 +18,14 @@
 * Search for tutoring
 * Offer tutoring
 * Book tutoring
-* Possibility to see where is the tutoring directly on the map (Google Maps) 
+* Possibility to see where is the tutoring directly on the map (Google Maps)
+* User profile
 
 ***
 ### Release 2
 * Mobile app
 * Possibility to find study groups
+* Every user have a calendar where will be displayed the reps schedule
 
 ***
 ### Branching System
