@@ -9,3 +9,6 @@ Our intent is to offer a service with maximum flexibility, where you can search 
 * Offer tutoring
 * Tutoring categorized by time, geographic area and subject (or argument)
 * Book tutoring
+
+### User Stories
+You can find our user stories here: 
