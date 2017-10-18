@@ -1,3 +1,3 @@
 * Vision
-* API and Software
+* API & Software
 * Organization
