@@ -22,3 +22,5 @@
 
 ***
 ### Release 2
+* Mobile app
+* Possibility to find study groups
