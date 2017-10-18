@@ -11,4 +11,4 @@ Our intent is to offer a service with maximum flexibility, where you can search 
 * Book tutoring
 
 ### User Stories
-You can find our user stories here: 
+You can find our user stories here: [Stories](https://waffle.io/gobberr/IS2)
