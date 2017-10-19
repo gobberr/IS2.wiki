@@ -5,7 +5,7 @@
 * [Luca Fregolon](https://github.com/luke08) (179520) - Back-end
 * [Saverio Turetta](https://github.com/save196) (180146) - Front-end
 * [Sebastiano Cassol](https://github.com/cassolseba) (180374) - Back-end
-* [Stefano Rizzolo](https://github.com/stefanoriz) () - Front-end
+* [Stefano Rizzolo](https://github.com/stefanoriz) (171962) - Front-end
 
 ***
 ### Communication
