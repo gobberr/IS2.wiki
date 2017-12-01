@@ -1,10 +1,10 @@
 ### Members ***
-* [Rupert Gobber](https://github.com/gobberr) (181836) - Back-end
+* [Rupert Gobber](https://github.com/gobberr) (181836) - Front-end
 * [Niccolò Carlo Bellucco](https://github.com/nicobell) (179412) - Back-end
 * [Aleksandar Gjoreski](https://github.com/alezen9) (181846) - Front-end
 * [Luca Fregolon](https://github.com/luke08) (179520) - Back-end
-* [Saverio Turetta](https://github.com/save196) (180146) - Front-end
-* [Sebastiano Cassol](https://github.com/cassolseba) (180374) - Back-end
+* [Saverio Turetta](https://github.com/save196) (180146) - Back-end
+* [Sebastiano Cassol](https://github.com/cassolseba) (180374) - Front-end
 
 ***
 ### Communication
