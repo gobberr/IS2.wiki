@@ -1,6 +1,6 @@
 ### Members ***
 * [Rupert Gobber](https://github.com/gobberr) (181836) - Front-end
-* [Niccolò Carlo Bellucco](https://github.com/nicobell) (179412) - Back-end
+* [Niccolò Carlo Bellucco](https://github.com/nicobell) (179412) - Back-end + Waffle Master
 * [Aleksandar Gjoreski](https://github.com/alezen9) (181846) - Front-end
 * [Luca Fregolon](https://github.com/luke08) (179520) - Back-end
 * [Saverio Turetta](https://github.com/save196) (180146) - Back-end
