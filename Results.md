@@ -1,4 +1,4 @@
-# Acceptance Testing
+## Acceptance Testing
 
-# Known Bugs
+## Known Bugs
 * Cannot upload .png images in user profile's account page
