@@ -29,4 +29,4 @@
 
 ***
 ### Branching System
-We analyzed the various branching systems and we choose the gitflow workflow methods because we think that it suits best for us.
+We analyzed the various branching systems and we choose the Gitflow Workflow method for the main features to be implemented, then for major fixes and enhancements we used a Master-only Workflow (we worked better using a Pair Programming strategy on debugging, because everyone knew better his own sections of code while trying to combine it all together).
