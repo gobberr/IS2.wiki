@@ -1,7 +1,7 @@
 * HTML/CSS
 * Heroku
 * Node.js
-* Database service (TBD)
+* Database service [Mongoose DB] (https://mlab.com/)
 * [Google Maps API](https://enterprise.google.com/intl/it/maps/products/mapsapi.html)
-* [Google Calendar API](https://developers.google.com/google-apps/calendar/)
+* Custom API (for retrieving users in DB on different requests)
 * Pingendo 4 (for mockup)
