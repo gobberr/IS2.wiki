@@ -1,5 +1,4 @@
 * HTML/CSS
-* Heroku
 * Node.js
 * Database service [Mongoose DB] (https://mlab.com/)
 * [Google Maps API](https://enterprise.google.com/intl/it/maps/products/mapsapi.html)
